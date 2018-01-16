@@ -2,7 +2,7 @@ Welcome to the ClosedXML.Report wiki!
 
 [What is ClosedXML.Report?](https://github.com/ClosedXML/ClosedXML.Report/wiki/What-is-ClosedXML.Report%3F)
 
-[Main idea](https://github.com/ClosedXML/ClosedXML.Report/wiki/Main-Idea%3F)
+[Main idea](https://github.com/ClosedXML/ClosedXML.Report/wiki/Main-idea%3F)
 
 ## Let's go 
 [Simple template](https://github.com/ClosedXML/ClosedXML.Report/wiki/Simple-template)
