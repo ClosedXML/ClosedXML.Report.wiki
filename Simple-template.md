@@ -4,6 +4,8 @@ workbook and transfers values of all fields for the current record. Then it name
 
 Excel formulas, in which variables are added, must be escaped `&`. As an example: `&=CONCATENATE(Addr1;" "; Addr2)`
 
+Cells with field formulas can be formatted by any known way, including conditional formatting.
+
 Take a simple example:
 
 ![simpletemplate](https://user-images.githubusercontent.com/1150085/35029927-31d53e8a-fb6e-11e7-8e9d-0bbeae351b1b.png)
