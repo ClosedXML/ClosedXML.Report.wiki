@@ -1,8 +1,13 @@
-Take a simple example
+You can use field formulas with braces {{ }} (ClosedXML.Report variables) in any cell of any sheet of the template
+workbook and Excel will find their values at run-time. How? ClosedXML.Report adds a hidden worksheet in a report
+workbook and transfers values of all fields for the current record. Then it names all these data cells.
+
+Excel formulas, in which variables are added, must be escaped `&`. As an example: `&=CONCATENATE(Addr1;" "; Addr2)`
+
+Take a simple example:
 
 ![simpletemplate](https://user-images.githubusercontent.com/1150085/35029927-31d53e8a-fb6e-11e7-8e9d-0bbeae351b1b.png)
 
-ClosedXML.Report finds the strings enclosed in braces {{ }} and replaces them with the variables passed while initailization.
 ```c#
 ...
         var template = new XLTemplate(workbook);
@@ -32,5 +37,3 @@ public class Customer
 }
 
 ```
-
-Excel formulas, in which variables are added, must be escaped `&`. As an example: `&=CONCATENATE(Addr1;" "; Addr2)`
