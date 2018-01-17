@@ -1,8 +1,8 @@
-Возьмём простой пример 
+Take a simple example
 
 ![simpletemplate](https://user-images.githubusercontent.com/1150085/35029927-31d53e8a-fb6e-11e7-8e9d-0bbeae351b1b.png)
 
-ClosedXML.Report находит строки заключённые в фигурные скобки {{ }} и заменяет их на переменные, переданные при настройке.
+ClosedXML.Report finds the strings enclosed in braces {{ }} and replaces them with the variables passed while initailization.
 ```c#
 ...
         var template = new XLTemplate(workbook);
@@ -33,4 +33,4 @@ public class Customer
 
 ```
 
-Формулы Excel, в которые добавлены переменные, должны быть экранированы &. Как пример: `&=CONCATENATE(Addr1;" ";Addr2)`
+Excel formulas, in which variables are added, must be escaped `&`. As an example: `&=CONCATENATE(Addr1;" "; Addr2)`
