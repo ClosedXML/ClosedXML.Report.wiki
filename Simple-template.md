@@ -1,8 +1,8 @@
-You can use field formulas with braces {{ }} (ClosedXML.Report variables) in any cell of any sheet of the template
+You can use _expressions_ with braces {{ }} in any cell of any sheet of the _template_
 workbook and Excel will find their values at run-time. How? ClosedXML.Report adds a hidden worksheet in a report
 workbook and transfers values of all fields for the current record. Then it names all these data cells.
 
-Excel formulas, in which variables are added, must be escaped `&`. As an example: `&=CONCATENATE(Addr1;" "; Addr2)`
+Excel formulas, in which _variables_ are added, must be escaped `&`. As an example: `&=CONCATENATE(Addr1;" "; Addr2)`
 
 Cells with field formulas can be formatted by any known way, including conditional formatting.
 
