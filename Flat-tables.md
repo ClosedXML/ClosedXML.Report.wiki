@@ -64,5 +64,7 @@ public class order
 
 В этом шаблоне мы можем найти две горизонтальных области, которые называются dates и PlanData_Hours. Каждая область состоит из одной ячейки. ClosedXML.Report такие области автоматически определяет как горизонтальные.
 ![horizontal template](https://user-images.githubusercontent.com/1150085/40270946-d75a91b2-5b9e-11e8-903b-844d13b26d61.png)
+
 Сгенерированный документ:
+
 ![horizontal result](https://user-images.githubusercontent.com/1150085/40272095-7779e93e-5bb0-11e8-8628-63faa6816ef0.png)
