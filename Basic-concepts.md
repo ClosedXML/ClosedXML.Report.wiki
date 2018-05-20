@@ -12,7 +12,7 @@ Expressions are enclosed in double braces {{ }}. A syntax similar to C # is used
 Example: `{{item.Product.Price * item.Product.Quantity}}`.
 
 ### Tags
-The lines enclosed in angle brackets are called tags and are control commands. Tags can have parameters.
+ClosedXML.Report имеет ряд встроенных возможностей, которые позволяют спрятать лист, отсортировать полученную область, получить итоги по ее колонкам, сгруппировать область и др. Эти дополнительные действия можно вызвать, дополнив книгу-шаблон тэгами листа, области или столбцов. Тэг – это строковое значение, заключённое в двойные угловые скобки и понятное анализатору ClosedXML.Report. Эти опции помогут вам получить промежуточные итоги, включить автофильтр, создать сводные таблицы по области и др. Теги могут иметь параметры.
 
 Example: `<<Range horizontal>>`.
 
